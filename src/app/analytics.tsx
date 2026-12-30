@@ -110,7 +110,7 @@ export default function AnalyticsScreen() {
     const { error: authError } = await client.auth.signInWithOtp({
       email,
       options: {
-        emailRedirectTo: `${window.location.origin}/analytics`,
+        emailRedirectTo: new URL(window.location.pathname, window.location.origin).toString(),
         shouldCreateUser: false,
       },
     });
