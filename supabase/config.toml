@@ -1,0 +1,7 @@
+project_id = "carryon-rules"
+
+[functions.judge-item]
+verify_jwt = true
+
+[functions.analytics-dashboard]
+verify_jwt = true
